@@ -116,7 +116,7 @@ const add=(id,list,unit)=>list.forEach(([name,price,was])=>{
   b.onclick=()=>{b.classList.add('flip');setTimeout(()=>{const o=b.classList.toggle('open');b.innerHTML=o?(off?back.replace(/(<b>[^<]*)/,'$1 '+off):back):front;b.classList.remove('flip')},300)};
   document.getElementById(id).appendChild(b);
 });
-add('plans',[['1 × 45 min','28,75 €','32,50 €'],['2 × 30 min','37,50 €','42,50 €'],['2 × 45 min','52,50 €','60 €'],['3 × 30 min','55 €','62,50 €'],['3 × 45 min','72,50 €','85 €']],'por semana');
+add('plans',[['1 × 45 min','28,75 €','32,50 €'],['2 × 30 min','37,50 €','42,50 €'],['2 × 45 min','52,50 €','60 €'],['3 × 30 min','55 €','63 €'],['3 × 45 min','72,50 €','85 €']],'por semana');
 add('single',[['45 min','30 €','37,50 €'],['60 min','37,50 €','42,50 €']],'por sessão');
 
 add('online',[['8 semanas','75 €<small style="display:block;font-size:15px">9,38 € por semana</small>'],['16 semanas','140 €<small style="display:block;font-size:15px">8,75 € por semana</small>','150 €'],['24 semanas','180 €<small style="display:block;font-size:15px">7,50 € por semana</small>','225 €']],'');
