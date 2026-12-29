@@ -119,7 +119,7 @@ const add=(id,list,unit)=>list.forEach(([name,price,was])=>{
 add('plans',[['1 × 45 min','28,75 €','32,50 €'],['2 × 30 min','37,50 €','42,50 €'],['2 × 45 min','52,50 €','60 €'],['3 × 30 min','55 €','63 €'],['3 × 45 min','72,50 €','85 €']],'por semana');
 add('single',[['45 min','30 €','37,50 €'],['60 min','37,50 €','42,50 €']],'por sessão');
 
-add('online',[['8 semanas','75 €<small style="display:block;font-size:15px">9,38 € por semana</small>'],['16 semanas','140 €<small style="display:block;font-size:15px">8,75 € por semana</small>','150 €'],['24 semanas','180 €<small style="display:block;font-size:15px">7,50 € por semana</small>','225 €']],'');
+add('online',[['8 semanas','75 €<small style="display:block;font-size:15px">9,38 € por semana</small>'],['16 semanas','135 €<small style="display:block;font-size:15px">8,75 € por semana</small>','150 €'],['24 semanas','180 €<small style="display:block;font-size:15px">7,50 € por semana</small>','225 €']],'');
 const d=document.querySelector('dialog');
 document.querySelectorAll('[data-img]').forEach(x=>x.onclick=()=>{const u=IMG[x.dataset.img];d.innerHTML=u?'<img alt="'+x.dataset.name+'" src="'+u+'">':'<p>Imagem a adicionar: '+x.dataset.name+'</p>';d.showModal()});
 d.onclick=()=>d.close();
