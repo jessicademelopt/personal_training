@@ -1,0 +1,17 @@
+{
+  "name": "Jéssica Melo | Personal Training",
+  "short_name": "Personal Training",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1e8e5",
+  "theme_color": "#f1e8e5",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
